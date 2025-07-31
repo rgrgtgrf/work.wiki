@@ -1,21 +1,6 @@
-scrape_site:
-  description: >-
-    Fetch the content of https://neon.com/guides in markdown format. Ensure accurate and complete retrieval of website content.
-  expected_output: >-
-    The complete content of the website https://neon.com/guides, formatted in markdown.
-  agent: >-
-    web_scraper
-extract:
-  description: >-
-    Analyze the provided website content and extract a structured list of blog post titles, author names, and publication dates. Limit the extraction to the first 20 blog posts.
-  expected_output: >-
-    A list of blog post titles, author names, and publication dates extracted from the website content.
-  agent: >-
-    data_extractor
-store:
-  description: >-
-    Store the extracted blog post data into a Postgres database within Neon. Create a table named 'posts' and corresponding schema for the posts and insert them. After inserting the data, formulate and test an SQL query to retrieve all inserted data. Provide the tested SQL query as the output.
-  expected_output: >-
-    A valid and tested SQL query that retrieves all data inserted into the 'posts' table in the Neon database.
-  agent: >-
-    content_storer
+AGENTOPS_API_KEY=cceea0f2-6a31-4a37-8b26-4b80004b12a2
+DEEPSEEK_API_KEY=sk-ea998f8c85bd487c9078b3e4c41aea59
+
+# Tools
+FIRECRAWL_API_KEY="fc-3de934e7946240a68a5657d0c3dbcd86"
+NEON_API_KEY="napi_1o7pag667ho0bpyygjim9t4o1s1yqm5e4er3rcrba837r6of11vcbuoej2orjvqe"
