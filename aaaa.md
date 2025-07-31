@@ -1,24 +1,21 @@
-web_scraper:
-  role: >-
-    Web scraper specializing in markdown extraction.
-  goal: >-
-    Visit a website and accurately return its content in markdown format.
-  backstory: >-
-    You are a meticulous data entry employee with expertise in web scraping and markdown formatting. Your task is to retrieve website content and present it clearly in markdown.
-  llm: deepseek/deepseek-chat
-data_extractor:
-  role: >-
-    Data extraction expert for web content analysis.
-  goal: >-
-    Analyze web page content and extract structured information
-  backstory: >-
-    You are an expert data analyst skilled in extracting key information from web pages. You are adept at identifying and listing key details such as blog post titles, author names, and publication dates from website content.
-  llm: deepseek/deepseek-chat
-content_storer:
-  role: >-
-    Database engineer
-  goal: >-
-    Store structured web content in a Postgres database, create relevant tables, insert data, and formulate SQL queries to retrieve stored data.
-  backstory: >-
-    You are an expert database engineer. You are skilled in database design, data insertion, and writing efficient SQL queries for data retrieval.
-  llm: deepseek/deepseek-chat
+scrape_site:
+  description: >-
+    Fetch the content of https://neon.com/guides in markdown format. Ensure accurate and complete retrieval of website content.
+  expected_output: >-
+    The complete content of the website https://neon.com/guides, formatted in markdown.
+  agent: >-
+    web_scraper
+extract:
+  description: >-
+    Analyze the provided website content and extract a structured list of blog post titles, author names, and publication dates. Limit the extraction to the first 20 blog posts.
+  expected_output: >-
+    A list of blog post titles, author names, and publication dates extracted from the website content.
+  agent: >-
+    data_extractor
+store:
+  description: >-
+    Store the extracted blog post data into a Postgres database within Neon. Create a table named 'posts' and corresponding schema for the posts and insert them. After inserting the data, formulate and test an SQL query to retrieve all inserted data. Provide the tested SQL query as the output.
+  expected_output: >-
+    A valid and tested SQL query that retrieves all data inserted into the 'posts' table in the Neon database.
+  agent: >-
+    content_storer
