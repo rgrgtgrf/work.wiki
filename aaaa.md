@@ -1,4 +1,4 @@
-cat web_scraper:
+web_scraper:
   role: >-
     Web scraper specializing in markdown extraction.
   goal: >-
