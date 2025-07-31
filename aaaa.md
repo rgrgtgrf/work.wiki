@@ -1,6 +1,1 @@
-AGENTOPS_API_KEY=cceea0f2-6a31-4a37-8b26-4b80004b12a2
-DEEPSEEK_API_KEY=sk-ea998f8c85bd487c9078b3e4c41aea59
-
-# Tools
-FIRECRAWL_API_KEY="fc-3de934e7946240a68a5657d0c3dbcd86"
-NEON_API_KEY="napi_1o7pag667ho0bpyygjim9t4o1s1yqm5e4er3rcrba837r6of11vcbuoej2orjvqe"
+1
